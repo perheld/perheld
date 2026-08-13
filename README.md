@@ -1,5 +1,5 @@
 ## Hi there 👋
-- 🔭 I’m currently working on the Arm stuff, mostly the backend of [ExecuTorch](https://github.com/pytorch/executorch/tree/main/backends/arm).
+- 🔭 I’m currently working on the Arm stuff in the backend of [ExecuTorch](https://github.com/pytorch/executorch/tree/main/backends/arm).
 - 🇪🇺 Located in Sweden
 - 🔗 For professional stuff reach me on [LinkedIn](https://www.linkedin.com/in/perkristianheld/)
 <!--
